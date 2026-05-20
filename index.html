@@ -448,7 +448,6 @@
     <div class="search-wrap">
       <div class="search-label">
         <span>Find Your Parcel</span>
-        <span class="count" id="total-count">—</span>
       </div>
       <div class="search-box">
         <input type="text" id="search" placeholder="Search by APN or address…" autocomplete="off" aria-describedby="search-hint search-note"/>
@@ -591,8 +590,6 @@ function initData(parcelData, districtData, stations) {
       .addTo(map);
   });
 
-  document.getElementById('total-count').textContent =
-    parcels.searchFeatures.length.toLocaleString() + ' parcels';
   map.fitBounds(districtLayer.getBounds(), { padding: [40, 40] });
 }
 
